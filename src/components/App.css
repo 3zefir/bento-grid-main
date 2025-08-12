@@ -1,0 +1,377 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+.main {
+  width: 100%;
+  max-width: 21.5em;
+  margin: 35px auto;
+  display: grid;
+  grid-template-areas: "media" "manage" "posting" "schedule" "followers" "audience" "quicker" "ai";
+}
+
+.main__media {
+  background-color: hsl(256, 67%, 59%);
+  width: 21.5em;
+  height: 17.9em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  grid-area: media;
+}
+
+.media__header {
+  text-align: center;
+  margin-top: 39px;
+}
+
+.content__image--media {
+  width: 12em;
+  margin: 21px auto 1px auto;
+}
+
+.title--italic {
+  font-style: italic;
+}
+
+.title--yellow {
+  font-style: normal;
+  color: hsl(39, 100%, 71%);
+  margin-right: 10px;
+}
+
+.main__manage {
+  width: 21.8em;
+  display: flex;
+  flex-direction: column;
+  margin-top: 48px;
+  border-radius: 10px;
+  grid-area: manage;
+}
+
+.manage__header {
+  margin-left: 17px;
+}
+
+.manage__content {
+  margin-top: 12px;
+  margin-left: 17px;
+}
+
+.header__image--manage {
+  width: 19.8em;
+}
+
+.content__title--manage {
+  width: 14.3em;
+}
+
+.main__posting {
+  background-color: hsl(39, 100%, 71%);
+  margin-top: 48px;
+  width: 21.5em;
+  height: 13.5em;
+  background-image: url("../assets/images/illustration-consistent-schedule.webp");
+  background-repeat: no-repeat;
+  background-size: 207px;
+  background-position: 17px 80px;
+  border-radius: 10px;
+  grid-area: posting;
+}
+
+.posting__header {
+  margin-left: 17px;
+  margin-top: 14px;
+}
+
+.header__title--posting {
+  width: 12em;
+}
+
+.main__schedule {
+  width: 21.5em;
+  height: 29.2em;
+  margin-top: 32px;
+  background-color: hsl(254, 88%, 90%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  grid-area: schedule;
+}
+
+.schedule__header {
+  margin-top: 30px;
+}
+
+.schedule__content {
+  margin-top: 23px;
+}
+
+.content__image--schedule {
+  width: 19.3em;
+}
+
+.schedule__footer {
+  margin-top: 17px;
+}
+
+.footer__title--schedule {
+  text-align: center;
+  width: 16em;
+}
+
+.main__followers {
+  background-color: hsl(256, 67%, 59%);
+  width: 21.5em;
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 23.4em;
+  border-radius: 10px;
+  grid-area: followers;
+}
+
+.followers__header {
+  margin-top: 21px;
+}
+
+.header__image--followers {
+  width: 14.4em;
+}
+
+.followers__footer {
+  margin-top: 35px;
+}
+
+.footer__title--followers {
+  text-align: center;
+  width: 8em;
+}
+
+.main__audience {
+  width: 21.5em;
+  margin-top: 32px;
+  height: 12em;
+  border-radius: 10px;
+  grid-area: audience;
+}
+
+.audience__header {
+  margin-left: 23px;
+  margin-top: 21px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.audience__footer {
+  margin-left: 23px;
+  margin-top: 24px;
+}
+
+.footer__image--audience {
+  width: 11.2em;
+}
+
+.main__quicker {
+  margin-top: 65px;
+  height: 14em;
+  width: 21.5em;
+  border-radius: 10px;
+  grid-area: quicker;
+}
+
+.quicker__header {
+  margin-left: 34px;
+  margin-top: 22px;
+}
+
+.quicker--purple {
+  color: hsl(256, 67%, 59%);
+  margin-left: 7px;
+  font-style: italic;
+}
+
+.footer__image--quicker {
+  width: 11.9em;
+}
+
+.quicker__footer {
+  margin-left: 32px;
+  margin-top: 25px;
+}
+
+.main__ai {
+  background-color: hsl(39, 100%, 71%);
+  margin-top: 32px;
+  width: 21.8em;
+  height: 21.8em;
+  border-radius: 10px;
+  grid-area: ai;
+}
+
+.ai__footer {
+  margin-left: 25px;
+  margin-top: 25px;
+}
+
+.footer__image--ai {
+  width: 13.7em;
+}
+
+.ai__header {
+  margin-left: 25px;
+  margin-top: 23px;
+}
+
+@media screen and (min-width: 375px) {
+  .main {
+    max-width: 70em;
+    grid-template-areas: "quicker media  media schedule" "ai manage posting schedule " "ai audience followers followers";
+    margin-top: 83px;
+    gap: 0;
+  }
+  .main__media {
+    width: 33.9em;
+    height: 20.2em;
+    margin-left: 18px;
+  }
+  .media__header {
+    margin-top: 35px;
+  }
+  .header__title--media {
+    text-align: center;
+    width: 20em;
+  }
+  .content__image--media {
+    margin-top: 10px;
+  }
+  .title--yellow {
+    margin-right: 20px;
+  }
+  .main__quicker {
+    margin-top: 0;
+    width: 16.8em;
+    height: 20.2em;
+  }
+  .quicker__header {
+    margin-top: 79px;
+    width: 12em;
+    margin-left: 32px;
+  }
+  .quicker__footer {
+    margin-top: 24px;
+  }
+  .footer__image--quicker {
+    width: 12em;
+  }
+  .quicker--purple {
+    display: block;
+    margin-left: 0;
+  }
+  .main__ai {
+    width: 16em;
+    margin-top: 123px;
+    height: 27.1em;
+  }
+  .ai__header {
+    margin-top: 26px;
+  }
+  .header__title--ai {
+    width: 5em;
+  }
+  .ai__footer {
+    margin-top: 54px;
+  }
+  .main__manage {
+    margin-top: 33px;
+    margin-left: 20px;
+    width: 15.9em;
+    overflow: hidden;
+    height: 15.5em;
+  }
+  .manage__header {
+    margin-top: 24px;
+    margin-left: 24px;
+  }
+  .header__image--manage {
+    width: 19.5em;
+  }
+  .manage__content {
+    margin-left: 23px;
+    margin-top: 17px;
+  }
+  .content__title--manage {
+    width: 7em;
+  }
+  .main__posting {
+    margin-left: -56px;
+    margin-top: 33px;
+    width: 15.9em;
+    height: 15.5em;
+    background-position: 23px 151px;
+    margin-right: 2px;
+  }
+  .posting__header {
+    margin-left: 24px;
+    margin-top: 24px;
+  }
+  .header__title--posting {
+    width: 7em;
+  }
+  .main__schedule {
+    margin-left: -19px;
+    margin-top: 0;
+    width: 16em;
+    overflow: hidden;
+    height: 37.8em;
+    margin-right: -50px;
+  }
+  .schedule__header {
+    margin-top: 50px;
+  }
+  .header__title--schedule {
+    width: 6.6em;
+  }
+  .content__image--schedule {
+    margin-left: 165px;
+    width: 22.4em;
+  }
+  .schedule__footer {
+    margin-top: 19px;
+  }
+  .footer__title--schedule {
+    text-align: left;
+    width: 11em;
+  }
+  .main__audience {
+    margin-top: 39px;
+    margin-left: 19px;
+  }
+  .footer__image--audience {
+    margin-top: 14px;
+  }
+  .audience__header {
+    margin-top: 20px;
+    margin-left: 17px;
+  }
+  .main__followers {
+    margin-left: -58px;
+    width: 34em;
+    height: 15.2em;
+    flex-direction: row;
+  }
+  .followers__header {
+    margin-left: 22px;
+    margin-top: 7px;
+  }
+  .followers__footer {
+    margin-left: 10px;
+    margin-top: 0;
+  }
+  .footer__title--followers {
+    text-align: left;
+  }
+}
+
+/*# sourceMappingURL=App.css.map */
